@@ -140,3 +140,26 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+/* Mobile layout for the academic homepage */
+@media(max-width:680px){
+  .profile-page > table .name{font-size:clamp(16px,5vw,30px);white-space:nowrap}
+}
+@media(max-width:540px){
+  .profile-page > table tr:has(>td>.name){display:grid;grid-template-columns:1fr 24%;align-items:center;margin:14px 16px 0;gap:0 12px}
+  .profile-page > table td:has(>.name){display:contents}
+  .profile-page > table td:has(>.name) + td{grid-column:2;grid-row:1;width:100%!important;max-width:none!important;padding:0!important}
+  .profile-page > table .name{grid-column:1;grid-row:1;font-size:clamp(17px,5.6vw,29px);text-align:left!important;margin:0;padding:0}
+  .profile-page > table .name~p{grid-column:1/-1;line-height:1.55;margin:14px 0 0}
+  .profile-page > table .name~p:last-child{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;font-size:0
+  }
+  .profile-page > table .name~p:last-child a{font-size:clamp(12px,3.6vw,14px);padding-block:5px}
+  .profile-page > table tr:has(>td>.one){display:grid;grid-template-columns:minmax(0,1fr)}
+  .profile-page > table tr:has(>td>.one)>td{
+    width:auto!important;padding:8px 16px!important;line-height:1.52;overflow-wrap:anywhere
+  }
+  .profile-page > table .one{margin:auto}
+  .profile-page > table tr:has(>td>div>img)>td{padding:12px!important}
+  .profile-page > table td>ul{padding-inline-start:22px}
+}
