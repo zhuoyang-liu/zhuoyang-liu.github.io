@@ -6,7 +6,7 @@
   const title = document.title;
   const description = document.querySelector('meta[name="description"]');
   const originalDescription = description?.content;
-  const blocks = () => document.querySelectorAll('article > :not(.bibliography), .bibliography h2, .works > li');
+  const blocks = () => document.querySelectorAll('article > :not(.bibliography), .bibliography h2, .works > li, #discussion');
 
   function swapText(chinese, keepPosition) {
     if (!copy) return;

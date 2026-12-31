@@ -61,7 +61,10 @@
   function update(){
     queued=false;
     const length=Math.max(root.scrollHeight-innerHeight,1);
-    const ratio=Math.min(1,Math.max(0,scrollY/length));
+    // Loading more comments shouldn't undo reading progress.
+    const end = headings[headings.length - 1];
+    const readingLength = end.id === 'discussion' ? Math.max(1, end.getBoundingClientRect().top + scrollY - innerHeight) : length;
+    const ratio=Math.min(1,Math.max(0,scrollY/readingLength));
     progress.style.transform='scaleX('+ratio+')';
     let index=0;
     for(let i=0;i<headings.length;i++){
