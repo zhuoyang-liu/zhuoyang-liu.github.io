@@ -317,3 +317,11 @@ html:lang(en) .table-wrap table{hyphens:auto}
   .toolbar{position:fixed;inset:0 0 auto}
   html:lang(en) :is(.masthead h1,.story h2) span{display:inline-block}
 }
+
+/* Original Chinese verse and classical quotations in the English essay. */
+html:lang(en) article [lang="zh-CN"]{
+  font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  font-style:normal;line-break:strict;overflow-wrap:normal
+}
+html:lang(en) article p[lang="zh-CN"]{line-height:1.85;text-wrap:balance}
+html:lang(en) article span[lang="zh-CN"]{font-size:.94em}
